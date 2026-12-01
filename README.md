@@ -2,7 +2,7 @@ Kategori: Verktyg och checkers
 Tagline: Read the terms before you ape.
 Plattform: Montra (Elysium)
 CA: (vid launch)   Domän: terms.trade   X: @TermsTrade
-Stil: montrakit · shell · graphite · serif · type
+Stil: montrakit · shell · ice · serif · grafik: grafikkit B (NullSwap: ice + inter, glossy pfp, wordmark-banner, hero-launch)
 Montra: tier 2 % · creator · anti-snipe 30 s
 
 ## Vad som är riktigt / larp

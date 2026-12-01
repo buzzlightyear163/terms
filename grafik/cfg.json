@@ -1,24 +1,79 @@
 {
  "name": "TERMS",
  "ticker": "TERMS",
- "tagline": "Read the terms before you ape.",
- "h1_a": "Read the terms",
- "h1_b": "before you ape.",
- "sub": "The term sheet for any Montra token, graded A to F, live from the pool.",
- "banner_sub": "The term sheet for any Montra token, graded A to F.",
+ "handle": "TermsTrade",
  "domain": "terms.trade",
- "theme": "graphite",
- "type": "serif",
- "look": "type",
- "mark": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M5 3h9.5L19 7.5V21H5z\"/><path d=\"M14.5 3v4.5H19\"/><path d=\"M8.5 11h7M12 11v6.5\"/></svg>",
- "pfp": "accent",
- "statement": [
-  "READ THE TERMS BEFORE YOU",
-  "APE"
- ],
- "live_line": [
-  "TERMS",
-  "IS LIVE",
-  "ON MONTRA"
- ]
+ "bio": "Paste a Montra CA and get its term sheet: the fee and who it pays, the creator's bag, where the supply sits and who bought first. Graded A to F, live from the pool.",
+ "palette": "ice",
+ "font": "inter",
+ "seed": 0,
+ "mark": "<g fill='currentColor'><rect x='8' y='12' width='84' height='13' rx='6.5'/><rect x='8' y='33' width='62' height='13' rx='6.5'/><rect x='8' y='54' width='74' height='13' rx='6.5'/><rect x='8' y='75' width='40' height='13' rx='6.5'/><circle cx='83' cy='81.5' r='9'/></g>",
+ "pfp": {
+  "style": "glossy",
+  "scale": 0.58
+ },
+ "banner": {
+  "bg": "solid",
+  "text": "wordmark",
+  "word": "terms",
+  "line": "Read the terms before you ape.",
+  "line2": "Every Montra token, graded A to F.",
+  "x": 230,
+  "y": 104,
+  "card": {
+   "title": "Terms for $TERMS",
+   "chips": [
+    "Grade A",
+    "Live on Montra"
+   ],
+   "rows": [
+    [
+     "§1 Fees",
+     "2% · creator wallet · A"
+    ],
+    [
+     "§2 Creator",
+     "first buy under 1.5% · A"
+    ],
+    [
+     "§4 Launch",
+     "anti-snipe 30 s · A"
+    ]
+   ],
+   "button": "Read terms"
+  },
+  "cardY": 56
+ },
+ "launch": {
+  "layout": "hero",
+  "bg": "solid",
+  "h1": [
+   "Read the terms",
+   "before you ape."
+  ],
+  "accent": "ape.",
+  "sub": "Paste a Montra CA and get the term sheet: the fee, the creator's bag, where the supply sits and who bought first.",
+  "card": {
+   "title": "Terms for $TERMS",
+   "chips": [
+    "Grade A",
+    "Live on Montra"
+   ],
+   "rows": [
+    [
+     "§1 Fees",
+     "2% · creator wallet · A"
+    ],
+    [
+     "§2 Creator",
+     "first buy under 1.5% · A"
+    ],
+    [
+     "§4 Launch",
+     "anti-snipe 30 s · A"
+    ]
+   ],
+   "button": "Read terms"
+  }
+ }
 }

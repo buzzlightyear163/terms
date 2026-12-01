@@ -6,7 +6,7 @@ Launcha själv på https://montramarkets.xyz/launch. Allt nedan låses vid launc
 
 Namn: TERMS
 Symbol: TERMS
-Bild: pfp.png (ljus ruta med dokument-T)
+Bild: pfp.jpg (isblå blank ikon: fyra rader och en punkt, under 2 MB)
 Sajt: https://terms.trade
 X: https://x.com/TermsTrade
 
