@@ -1,0 +1,24 @@
+{
+ "name": "TERMS",
+ "ticker": "TERMS",
+ "tagline": "Read the terms before you ape.",
+ "h1_a": "Read the terms",
+ "h1_b": "before you ape.",
+ "sub": "The term sheet for any Montra token, graded A to F, live from the pool.",
+ "banner_sub": "The term sheet for any Montra token, graded A to F.",
+ "domain": "terms.trade",
+ "theme": "graphite",
+ "type": "serif",
+ "look": "type",
+ "mark": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M5 3h9.5L19 7.5V21H5z\"/><path d=\"M14.5 3v4.5H19\"/><path d=\"M8.5 11h7M12 11v6.5\"/></svg>",
+ "pfp": "accent",
+ "statement": [
+  "READ THE TERMS BEFORE YOU",
+  "APE"
+ ],
+ "live_line": [
+  "TERMS",
+  "IS LIVE",
+  "ON MONTRA"
+ ]
+}
